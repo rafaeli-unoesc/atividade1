@@ -1,0 +1,13 @@
+body {
+    color: rgb(177, 177, 177);
+    margin: 0px;
+    font-family: Tahoma;
+}
+
+header {
+    background-color: rgb(126, 94, 255);
+    margin: 0px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
